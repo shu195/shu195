@@ -3,7 +3,8 @@
 # Shubham Barmase
 ### Independent Researcher &middot; Tensor Architectures &middot; Hypercomplex Deep Learning &middot; Computational Number Theory
 
-[![arXiv:2611.33983](https://img.shields.io/badge/arXiv-2611.33983%20%5Bcs.LG%5D-b31b1b.svg?style=for-the-badge)](https://arxiv.org/abs/2611.33983)
+[![arXiv Profile](https://img.shields.io/badge/arXiv-barmase__s__1-b31b1b.svg?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/a/barmase_s_1.html)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0006--3806--0932-A6CE39.svg?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0006-3806-0932)
 [![HuggingFace](https://img.shields.io/badge/HuggingFace-spacetime9-FFD21E.svg?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/spacetime9)
 [![Zenodo](https://img.shields.io/badge/Zenodo-DOIs-024DAD.svg?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.24424501)
 [![X / Twitter](https://img.shields.io/badge/X-@ShubhamBarmase2-000000.svg?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ShubhamBarmase2)
@@ -68,6 +69,7 @@
 ## Contact
 
 - **Email:** `barmase32@gmail.com`
-- **arXiv:** [`arXiv:2611.33983`](https://arxiv.org/abs/2611.33983)
+- **arXiv Author Profile:** [`arxiv.org/a/barmase_s_1.html`](https://arxiv.org/a/barmase_s_1.html)
+- **ORCID:** [`0009-0006-3806-0932`](https://orcid.org/0009-0006-3806-0932)
 - **HuggingFace:** [`spacetime9`](https://huggingface.co/spacetime9)
 - **X / Twitter:** [`@ShubhamBarmase2`](https://x.com/ShubhamBarmase2)
